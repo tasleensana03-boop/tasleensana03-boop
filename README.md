@@ -3,7 +3,7 @@
 ###  Aspiring Full Stack Developer
 
 <p align="center">
-  <img src="./github-girl.png" width="800" />
+  <img src="./github-girl.png.png" width="800" />
 </p>
 
 I'm a 4th-year Artificial Intelligence & Data Science student passionate about building web applications and learning how different technologies work together.
