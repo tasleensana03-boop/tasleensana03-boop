@@ -84,4 +84,4 @@ I'm currently focused on improving my skills in:
 
 <p align="center">
   <i>Always learning, always improving.</i>
-</p>ys learning. Always building.
+</p>
