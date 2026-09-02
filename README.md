@@ -1,18 +1,87 @@
-# 💫 About Me:
-Hii, I'm Tasleen<br>B.E in Artificial intelligence and data science <br>"Aspiring Data Analyst|Python Enthusiast<br>skilled in Python,SQL,Excel,Power BI,HTML,CSS,Git & GitHub<br>Currently learning Data Analytics and building real-world Projects
+# 👋 Hi, I'm Tasleen Sana
 
+### 🚀 Aspiring Full Stack Developer
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.tasleen._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Tasleen sana) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Fairy_sana) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tasleensana03@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=tasleensana03-boop &theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=tasleensana03-boop &theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tasleensana03-boop &theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I'm a 4th-year Artificial Intelligence & Data Science student passionate about building web applications and learning how different technologies work together.
 
 ---
-[![](https://komarev.com/ghpvc/?username=tasleensana03-boop &icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># tasleensana
+## 👩‍💻 About Me
+
+- 🎓 4th-year Artificial Intelligence & Data Science student
+- 🚀 Aspiring Full Stack Developer
+- 💻 Interested in building web applications
+- 🔗 Interested in working with REST APIs
+- 🤖 Interested in AI-powered applications
+- 🌱 Continuously learning and improving my development skills
+
+---
+
+## 🛠️ Technologies I Work With
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+
+<img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
+
+<img src="https://img.shields.io/badge/AI%20Applications-8E44AD?style=for-the-badge&logo=openai&logoColor=white" />
+
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+I'm currently focused on improving my skills in:
+
+- Full Stack Development
+- Frontend Development
+- Backend Development
+- APIs
+- Databases
+- Problem Solving
+
+---
+
+## 🎯 My Goal
+
+> To become a strong Full Stack Developer by continuously learning, building, and improving my problem-solving skills.
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/tasleensana03-boop">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/tasleen-sana-8ab01a301">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:tasleensana03@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/.tasleen._/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+</p>
+
+---
+
+### 💙 Learning. Building. Growing.
+
+<p align="center">
+  <i>Always learning, always improving.</i>
+</p>ys learning. Always building.
