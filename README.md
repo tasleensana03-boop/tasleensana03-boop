@@ -2,7 +2,6 @@
 
 ### Aspiring Data Scientist | AI & Machine Learning Enthusiast
 
-\<p align="center">   \<img src="./github-girl.png.png" width="800" /> \</p>
 
 I'm a final-year Artificial Intelligence & Data Science undergraduate passionate about exploring data, building machine learning models, and developing AI-powered solutions to solve real-world problems.
 
@@ -10,13 +9,13 @@ I'm a final-year Artificial Intelligence & Data Science undergraduate passionate
 
 ## About Me
 
-- 🎓 Final-year Artificial Intelligence & Data Science undergraduate
-- 📊 Aspiring Data Scientist
-- 🐍 Passionate about Python and Data Analysis
-- 🤖 Interested in Machine Learning and Artificial Intelligence
-- 📈 Enjoy exploring datasets and discovering meaningful insights
-- 💡 Interested in building data-driven and AI-powered applications
-- 🌱 Continuously learning and improving my technical skills
+Final-year Artificial Intelligence & Data Science undergraduate
+Aspiring Data Scientist
+Passionate about Python and Data Analysis
+Interested in Machine Learning and Artificial Intelligence
+Enjoy exploring datasets and discovering meaningful insights
+Interested in building data-driven and AI-powered applications
+Continuously learning and improving my technical skills
 
 ---
 
@@ -33,29 +32,29 @@ I'm a final-year Artificial Intelligence & Data Science undergraduate passionate
 
 I'm currently focused on strengthening my knowledge in:
 
-- 📊 Data Analysis and Exploratory Data Analysis (EDA)
-- 🧠 Machine Learning Algorithms
-- 🤖 Artificial Intelligence and Generative AI
-- 🐍 Python for Data Science
-- 🗄️ SQL and Database Management
-- 📈 Data Visualization and Statistical Analysis
-- 💻 Problem Solving and DSA
+Data Analysis and Exploratory Data Analysis (EDA)
+Machine Learning Algorithms
+Artificial Intelligence and Generative AI
+Python for Data Science
+SQL and Database Management
+Data Visualization and Statistical Analysis
+Problem Solving and DSA
 
 ---
 
 ## Projects & Interests
 
-- Building Machine Learning-based applications
-- Exploring real-world datasets and extracting insights
-- Developing AI-powered solutions
-- Working on data-driven projects
-- Experimenting with different ML algorithms and techniques
+Building Machine Learning-based applications
+Exploring real-world datasets and extracting insights
+Developing AI-powered solutions
+Working on data-driven projects
+Experimenting with different ML algorithms and techniques
 
 ---
 
 ## My Goal
 
-> To become a skilled Data Scientist by transforming raw data into meaningful insights, building intelligent machine learning solutions, and continuously learning new technologies.
+To become a skilled Data Scientist by transforming raw data into meaningful insights, building intelligent machine learning solutions, and continuously learning new technologies.
 
 ---
 
@@ -81,8 +80,8 @@ I'm currently focused on strengthening my knowledge in:
 
 ---
 
-### Exploring Data. Building Intelligence. Creating Impact.
+### Turning Data Into Insights. Insights Into Impact.
 
-\<p align="center">
-&#x20; \<i>Learn. Analyze. Innovate. Repeat. ✨\</i>
-\</p>
+<p align="center">
+  <i>Explore. Discover. Predict. Innovate. </i>
+</p>
